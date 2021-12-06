@@ -36,3 +36,4 @@ thesis.run.xml*
 *_latexmk*
 /thesis.synctex(busy)
 /thesis-blx.bib
+/thesis.pdf
