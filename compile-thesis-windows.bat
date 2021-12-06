@@ -20,6 +20,7 @@ DEL "%FILENAME%.dvi"
 
 pdflatex -interaction=nonstopmode "%FILENAME%.tex"
 bibtex "%FILENAME%.aux"
+biber %FILENAME%
 makeindex "%FILENAME%.aux"
 makeindex "%FILENAME%.idx"
 makeindex "%FILENAME%.nlo" -s nomencl.ist -o "%FILENAME%".nls
@@ -28,20 +29,7 @@ makeindex "%FILENAME%.nlo" -s nomencl.ist -o "%FILENAME%".nls
 pdflatex -interaction=nonstopmode "%FILENAME%.tex"
 
 
-DEL "%FILENAME%.aux"
-DEL "%FILENAME%.bbl"
-DEL "%FILENAME%.blg"
-DEL "%FILENAME%.d"
-DEL "%FILENAME%.fls"
-DEL "%FILENAME%.ild"
-DEL "%FILENAME%.ind"
-DEL "%FILENAME%.toc"
-DEL "%FILENAME%.lot"
-DEL "%FILENAME%.lof"
-DEL "%FILENAME%.idx"
-DEL "%FILENAME%.out"
-DEL "%FILENAME%.nlo"
-DEL "%FILENAME%.nls"
-
+PAUSE
 
 "%FILENAME%.pdf"
+

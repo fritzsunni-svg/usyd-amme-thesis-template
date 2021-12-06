@@ -14,9 +14,6 @@
 *make*
 *.d*
 *.bcf*
-*.blg*
-*~*
-*.nlo*
 *make
 *.d
 *.btmp*
@@ -37,3 +34,5 @@ thesis.run.xml*
 *run.xml*
 *.latexmkrc*
 *_latexmk*
+/thesis.synctex(busy)
+/thesis-blx.bib

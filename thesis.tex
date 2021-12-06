@@ -2,7 +2,7 @@
 % Please have a look at the README.md file for info on how to use the template
 
 % For printing:
-\documentclass[a4paper,12pt,times,numbered,print,oneside]{PhDThesisPSnPDF}
+\documentclass[a4paper,12pt,times,custombib,print,oneside]{PhDThesisPSnPDF}
 
 % For online pdf:
 %\documentclass[a4paper,12pt,times,numbered]{PhDThesisPSnPDF}
@@ -170,9 +170,9 @@
 % ******************************** Main Matter *********************************
 \mainmatter
 
-\include{1_Introduction/Introduction}
+%\include{1_Introduction/Introduction}
 \include{2_Chapter2/chapter2}
-\include{3_Chapter3/chapter3}
+%\include{3_Chapter3/chapter3}
 %\include{4_Chapter4/chapter4}
 %\include{5_Chapter5/chapter5}
 %\include{6_Chapter6/chapter6}
@@ -191,11 +191,11 @@
 % Bibliography style previews: http://nodonn.tipido.net/bibstyle.php
 % Reference styles: http://sites.stat.psu.edu/~surajit/present/bib.htm
 
-\bibliographystyle{ieeetr}
+%\bibliographystyle{ieeetr}
 %\bibliographystyle{unsrt} % Use for unsorted references
 %\bibliographystyle{plainnat} % use this to have URLs listed in References
 \cleardoublepage
-\bibliography{References/references} % Path to your References.bib file
+%\bibliography{References/references} % Path to your References.bib file
 
 
 % If you would like to use BibLaTeX for your references, pass `custombib' as
@@ -203,7 +203,7 @@
 % specified in the preamble.tex file in the custombib section.
 % Comment out the lines related to natbib above and uncomment the following line.
 
-%\printbibliography[heading=bibintoc, title={References}]
+\printbibliography[heading=bibintoc, title={References}]
 
 
 \end{spacing}
@@ -211,8 +211,8 @@
 % ********************************** Appendices ********************************
 
 \begin{appendices} % Using appendices environment for more functunality
-	\include{Appendix1/appendix1}
-	\include{Appendix2/appendix2}
+	%\include{Appendix1/appendix1}
+	%\include{Appendix2/appendix2}
 
 	% Can be deleted if not a SIPS thesis
 	\ifSipsThesis
