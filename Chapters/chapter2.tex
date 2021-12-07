@@ -91,7 +91,25 @@ Number of days until recovery: 10
 
 Combined with a population size of 140,000 which is about the size of Venice at the start of the outbreak gives the correct number of deaths as well as a peak around the same time as the actual one in Venice, but it does not correctly predict the smaller second wave, instead it predicts a much larger peak before the plague eventually dissipates.
 
-%FIGURES GO HERE
+
+
+\subsection{Model simulated outbreak of Venice coded in R vs plot created using parish records}
+
+\graphicspath{{Chapters/Plots}}
+
+\begin{figure}[htbp!] 
+\centering    
+\includegraphics[page=2, width=0.8\textwidth]{VeniceSim}
+\caption{Simulated model of the Venice outbreak coded in R}
+\label{fig:venicePlot}
+\end{figure}
+
+\begin{figure}[htbp!] 
+\centering    
+\includegraphics[width=0.8\textwidth]{LabeledVeniceParishDataPlot-fix}
+\caption{Venice 1630--1631 weekly mortality plot}
+\label{fig:venicePlot}
+\end{figure}
 
 
 If this model had not accurately assessed the number of deaths from the Venetian outbreak, it would not have been difficult to adjust the variables until it did, perhaps adjusting the case fatality rate closer to a pneumonic driven outbreak, or the rate of infection in a similar direction. Other adjustments could include tailoring the importation of plague by accounting for more infected merchants or creating a variable for the estimated number of infected rats. As this model does not perfectly match up to the waves of plague in Venice, creating a new one with the aforementioned alterations to the equation might result in a model that does, but without access to Venice’s death records it would not be possible to know that this model does not reflect the two peaks of mortality that Venice suffered rather than the one the model shows. In cities without meticulous surviving records, this model might be accepted as an accurate representation of the outbreak. This is why a statistical model is only a component and not the answer to understanding historic outbreaks. Though the records from many other cities have not survived or are fragmented, other information like primary sources describing the plague, laws concerning public health, burials, and other cultural and ecological details can assist with analysis. When looking at this information from Venice, it is possible to deduce that this particular plague outbreak was unusual long. The primary sources that lent themselves to this deduction will be discussed later in this chapter in the section dedicated to examining the cultural factors that impacted plague reactions in Venice.
