@@ -12,30 +12,51 @@ The theory that the Great Fire of London brought an end to the Second Pandemic i
 
 \section{Analysis of data from R and maps}
 
-While the maps compiled from Venice’s outbreak data clearly demonstrate when the mortality peaked, they lack a visual representation of how the plague spread throughout the city. In contrast, it is quite clear where the epidemic in London began and the spread through the city has a better visual representation. This is likely rooted in the nature of the outbreak as it did not have the long and slow progress through the city that Venice’s outbreak did. 
+While the maps compiled from Venice’s outbreak data clearly demonstrate when the mortality peaked, they lack a visual representation of how the plague spread throughout the city. In contrast, it is quite clear where the epidemic in London began and the spread through the city has a better visual representation (\cref{fig:london1,fig:london2,fig:london3}). This is likely rooted in the nature of the outbreak as it did not have the long and slow progress through the city that Venice’s outbreak did. 
 
 
+\graphicspath{{Chapters/LondonMaps}}
 
-%MAPS GO HERE
+\begin{figure}[H] 
+\centering    
+\includegraphics[width=0.8\textwidth]{1}
+\caption{London weekly mortality by parish, May 9, 1665}
+\label{fig:london1}
+\end{figure}
 
+\begin{figure}[p] 
+\centering    
+\includegraphics[width=0.8\textwidth]{2}
+\caption{London weekly mortality by parish, July 11, 1665}
+\label{fig:london2}
+\end{figure}
+
+\begin{figure}[p] 
+\centering    
+\includegraphics[width=0.8\textwidth]{3}
+\caption{London weekly mortality by parish, September 12, 1665}
+\label{fig:london3}
+\end{figure}
+
+\pagebreak
 
 Using the same formula as with the Venice outbreak to simulate mortality in a city the size of London produces a graph (\cref{fig:londonSim}) that has mortality peaking roughly around when the actual peak of mortality occurred during the Great Plague (\cref{fig:londonPlot}). The predicted number of mortalities, however, is where the simulated model and the actual data differ, unlike Venice where the number of mortalities was about the same, but the pattern of the outbreak varied. This could mean that either the case fatality ratio, the $R_0$ or both varied between the two outbreaks. While the percentage of the population that succumbed to plague was fairly similar between the two outbreaks, the outbreak in London had a quick build up to the peak of fatalities, whereas Venice’s outbreak was sustained for a longer period. During the peak of London’s outbreak an estimated 1.66\% of the population succumbed in one week, whereas in Venice the worst week carried away about 1.93\% of the population. The average mortality per week in Venice was about 0.18\%, with 40,000 deaths occurring during the 3 years of recorded plague deaths. In London the number of fatalities recorded tallied 68,596, however, the actual total is thought to be about 100,000 during 1665. As previously mentioned, it was a mandate that all mortality must be recorded by each parish in Venice, and deaths attributed to plague were given particular attention; however, no such mandate existed in London. Additionally, confirmation of plague cases was left to hired searchers who were often uneducated and susceptible to bribery from households wishing to avoid quarantine rather than individuals with medical training like in Venice. 
 
 
 \graphicspath{{Chapters/Plots}}
 
-\begin{figure}[htbp!] 
-\centering    
-\includegraphics[page=2, width=0.8\textwidth]{LondonSim}
-\caption{Theoretical model using London’s population size}
-\label{fig:londonSim}
-\end{figure}
-
-\begin{figure}[htbp!] 
+\begin{figure}[ht!] 
 \centering    
 \includegraphics[width=0.8\textwidth]{BetterLondonPlotFixed.png}
 \caption{London’s outbreak plotted using data from the Bills of Mortality}
 \label{fig:londonPlot}
+\end{figure}
+
+\begin{figure}[ht!] 
+\centering    
+\includegraphics[page=2, width=0.8\textwidth]{LondonSim}
+\caption{Theoretical model using London’s population size}
+\label{fig:londonSim}
 \end{figure}
 
 
