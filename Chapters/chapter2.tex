@@ -1,7 +1,7 @@
 %!TEX root = ../thesis.tex
 %!TeX spellcheck = en_GB 
 
-\chapter{Venice Plague Outbreak}
+\chapter{Venice plague outbreak}
 
 \section{Introduction}
 
@@ -12,11 +12,41 @@ When examining the history and culture of Venice it is essential to consider the
 Venetian plague hospitals or lazaretti, are among the earliest purpose-built hospitals for dealing with plague. During the Black Death people typically received medical attention in their homes, or in religious buildings, though at its peak many did not receive any treatment due to the sheer volumes of the sick and dying. Those admitted to these early plague hospitals were not just the sick, but also those who were known to have been exposed to the plague, including the families of the infected. It is entirely probable that this practice of isolating people who did not have plague and may not have contracted it at all with those who certainly were ill led to many being infected who perhaps would have escaped the disease otherwise, especially if isolated from their relatives who were ill. Regardless, treating plague patients and isolating the potentially infected may seem like a good way to decrease the mortality during outbreaks; however, in the case of Venice it is not that straightforward. During the 16th and 17th centuries Venice had mortality rates either on par with other cities in the region, or higher despite implementing public health measures like quarantine earlier.\autocite{crawshaw_plague_2012} From this it can be concluded that virulence of the plague is impacted by more than a small handful of social changes. 
 
 
-\section{Analysis of Maps and Models}
+\section{Analysis of maps and models}
 
 In 1504 a law was enacted in Venice that mandated the creation of death registers.\autocite{bamji_medical_2016} Parish officials were required to record any illness or deaths in their parish on a daily basis and were instructed to detail any suspicions of plague as well as whether plague like symptoms had been assessed by a doctor. These registers were then compiled into a series of records called “Necrologi”. While not all of these records have survived to the present day, Lazzari et al\autocite{lazzari_digital_2020} have digitized the records from 1630-31. Parishes are not static in number nor boundaries, but approximately 70 parishes existed during this era, of which the records from 54 have survived and been digitized. This analysis of Venice’s outbreak is based upon these parish records. Lodovico Ughi’s 1729 map of Venice serves as the reference for the location of the parishes as most maps created prior to his simply copied previous maps without amending them. Ughi conducted a field survey before drawing his map, thus created a more reliable document, complete with the labelling of parishes, albeit without the inclusion of clear boundary lines between each. I have used this map as a template to create a map in ArcGIS Pro of the parishes of Venice in 1630 and from there used the records to create a visual image of the spread of plague between parishes. The data was consolidated into weekly mortality numbers so it can be compared to the outbreak in London as the latter’s records were produced on a weekly basis rather than on a daily one.
 
-%MAPS GO HERE
+
+\graphicspath{{Chapters/VeniceMaps}}
+
+\begin{figure}[htbp!] 
+\centering    
+\includegraphics[width=0.8\textwidth]{1630-05-28}
+\caption{Venice weekly mortality by parish, May 28 1630}
+\label{fig:venice1}
+\end{figure}
+
+\begin{figure}[htbp!] 
+\centering    
+\includegraphics[width=0.8\textwidth]{1630-08-06}
+\caption{Venice weekly mortality by parish, August 6 1630}
+\label{fig:venice2}
+\end{figure}
+
+\begin{figure}[htbp!] 
+\centering    
+\includegraphics[width=0.8\textwidth]{1630-10-15}
+\caption{Venice weekly mortality by parish, October 15 1630}
+\label{fig:venice3}
+\end{figure}
+
+\begin{figure}[htbp!] 
+\centering    
+\includegraphics[width=0.8\textwidth]{1630-11-05}
+\caption{Venice weekly mortality by parish, November 5 1630}
+\label{fig:venice4}
+\end{figure}
+
 
 Though these maps are able to demonstrate the slow burn of Venice’s outbreak as well as the increase and decline in cases, they don’t provide much information about the spread between the parishes when compared to their London counterparts which will be discussed in more detail in the next chapter. The two peaks during the Venetian outbreak are clear and the maps also show that the plague did not vanish from the city between the peaks. Most parishes continued to have at least one incidence of death every week between January 1630 and December 1631. This suggests that the plague was not reintroduced from an outside source between the peak in autumn of 1630 and the second smaller peak in the summer of 1631. 
 
@@ -63,41 +93,11 @@ Combined with a population size of 140,000 which is about the size of Venice at 
 
 %FIGURES GO HERE
 
-\graphicspath{{Chapters/VeniceMaps}}
-
-\begin{figure}[htbp!] 
-\centering    
-\includegraphics[width=0.8\textwidth]{1630-05-28}
-\caption{Venice weekly mortality by parish, May 28 1630}
-\label{fig:venice1}
-\end{figure}
-
-\begin{figure}[htbp!] 
-\centering    
-\includegraphics[width=0.8\textwidth]{1630-08-06}
-\caption{Venice weekly mortality by parish, August 6 1630}
-\label{fig:venice2}
-\end{figure}
-
-\begin{figure}[htbp!] 
-\centering    
-\includegraphics[width=0.8\textwidth]{1630-10-15}
-\caption{Venice weekly mortality by parish, October 15 1630}
-\label{fig:venice3}
-\end{figure}
-
-\begin{figure}[htbp!] 
-\centering    
-\includegraphics[width=0.8\textwidth]{1630-11-05}
-\caption{Venice weekly mortality by parish, November 5 1630}
-\label{fig:venice4}
-\end{figure}
-
 
 If this model had not accurately assessed the number of deaths from the Venetian outbreak, it would not have been difficult to adjust the variables until it did, perhaps adjusting the case fatality rate closer to a pneumonic driven outbreak, or the rate of infection in a similar direction. Other adjustments could include tailoring the importation of plague by accounting for more infected merchants or creating a variable for the estimated number of infected rats. As this model does not perfectly match up to the waves of plague in Venice, creating a new one with the aforementioned alterations to the equation might result in a model that does, but without access to Venice’s death records it would not be possible to know that this model does not reflect the two peaks of mortality that Venice suffered rather than the one the model shows. In cities without meticulous surviving records, this model might be accepted as an accurate representation of the outbreak. This is why a statistical model is only a component and not the answer to understanding historic outbreaks. Though the records from many other cities have not survived or are fragmented, other information like primary sources describing the plague, laws concerning public health, burials, and other cultural and ecological details can assist with analysis. When looking at this information from Venice, it is possible to deduce that this particular plague outbreak was unusual long. The primary sources that lent themselves to this deduction will be discussed later in this chapter in the section dedicated to examining the cultural factors that impacted plague reactions in Venice.
 
 
-\section{Public Health Reaction}
+\section{Public health reaction}
 
 Cecilio Fuoli speculated in 1675 that the 1630 and 1575 plague outbreaks were worse in terms of mortality because of the lack of messages to the public about the outbreak\autocite{crawshaw_plague_2012}. A physician who witnessed the latter outbreak wrote that few physicians stated that the disease was in fact plague, leading to the populace continuing to circulate rather than isolating or changing other behaviors. This account brings up the question of why the doctors of the time did not believe the outbreak was plague until it was too late, as he states that many were divided on what the contagion was, but it also indicates that there was a response typically expected from the public during an outbreak of plague in the city. This demonstrates that it was part of the 16th and 17th century Venetian culture to change daily behaviors and routine when plague began to circulate. By this period plague symptoms had been well recorded, and outbreaks reoccurred often enough that it can be assumed that most physicians at the time had at least read about what the disease looked like if they had not encountered it firsthand. It can be expected that there are discrepancies between doctors about what the cause of an illness is, even in modern times when it’s easier to confirm a diagnosis, however, these accounts are suggestive of outbreaks that varied enough from the contemporary literature and other witnessed outbreaks for there to be a notable lack of physicians diagnosing the disease as plague initially.  A group that was brought in from Padua to assess the 1575 outbreak after doctors in Venice could not reach a consensus on whether the illness spreading throughout the city was plague or something else also misdiagnosed the contagion as not being plague, leading to an official announcement from the government assuring the populace that the contagion, while contagious and harmful, was not actually plague\autocite{crawshaw_plague_2012}. As a result, the population began to circulate in the city again causing the outbreak to worsen.
 
