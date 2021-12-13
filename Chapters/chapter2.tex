@@ -3,7 +3,7 @@
 
 \chapter{Venice plague outbreak}
 
-\section{Introduction}
+%\section{Introduction}
 
 The 1630--31 plague epidemic in Venice killed an estimated third of the total population. This population had been dwindling prior to the outbreak; however, this wave is thought to have made a significant contribution to the decline and fall of the Republic of Venice as it decimated the population and economy during a crucial period of political unrest in Europe.\autocite{alfani_plague_2019} The plague was brought to Venice by troops fighting in the Thirty Years War, and due to the wartime conditions the usual methods of quarantine were nullified.\autocite{ell_three_1989} The overall death toll on the Italian Peninsula is estimated to be about 25\%, or one million people, with some cities suffering losses to about half of their population while others were spared the plague entirely. Suicide PCR of teeth collected from various burial sites in Venice dated between the 14\textsuperscript{th} and 17\textsuperscript{th} century have confirmed the presence of Yersinia pestis.\autocite{tran_high_2011}
 
@@ -51,7 +51,7 @@ In 1504 a law was enacted in Venice that mandated the creation of death register
 Though these maps (\cref{fig:venice1,fig:venice2,fig:venice3,fig:venice4}, appendix \ref{appendix:venice}) are able to demonstrate the slow burn of Venice’s outbreak as well as the increase and decline in cases, they don’t provide much information about the spread between the parishes when compared to their London counterparts which will be discussed in more detail in the next chapter. The two peaks during the Venetian outbreak are clear and the maps also show that the plague did not vanish from the city between the peaks. Most parishes continued to have at least one incidence of death every week between January 1630 and December 1631. This suggests that the plague was not reintroduced from an outside source between the peak in autumn of 1630 and the second smaller peak in the summer of 1631. 
 
 The maps provide a clear visual image of the data, which can also be viewed in graph format and compared to a theoretical model of a plague outbreak in a city the size of Venice. One persistent challenge of analysing the past has always been the lack of detailed records. Many cities have collected and recorded population data throughout history, but time and conflict have degraded or destroyed a portion of these records. Of those that survive the details provided may vary. Venice is considered to be one of the more meticulous record keeping cities of medieval and early modern Europe, making the task of graphing plague mortality fairly straightforward. The data from other cities that were devastated by plague outbreaks have not always left modern researchers with the same amount of reliable information, a problem some researchers have tried to solve with statistical modeling. The control model uses this SEIRDS equation,\autocite{jombart_models} which informs the R code using the Odin package, with the following variables, chosen because they are the average variables of a bubonic transmitted infection:
-
+\pagebreak
 \begin{align*}
   S_{t+1} &= S_t - \beta \frac{S_t (I_{R,t} + I_{D,t})}{N_t} + \omega R_t \\
   E_{t+1} &= E_t + \beta \frac{S_t (I_{R,t} + I_{D,t})}{N_t} - \delta E_t + \epsilon \\
@@ -81,7 +81,7 @@ where:
  \omega   &  rate waning immunity \\
 \end{conditions}
 
-\subsection{Model simulated outbreak of Venice coded in R vs plot created using parish records}
+%\subsection{Model simulated outbreak of Venice coded in R vs plot created using parish records}
 \begin{myList}
  Case fatality                 &  33\%\footnote{This is also the estimated percentage of the actual mortality in Venice} \\
  Recovery rate                 &  67\% \\
@@ -97,18 +97,19 @@ Combined with a population size of 140,000 which is about the size of Venice at 
 
 \graphicspath{{Chapters/Plots}}
 
-\begin{figure}[htbp!] 
-\centering    
-\includegraphics[page=2, width=0.8\textwidth]{VeniceSim}
-\caption{Simulated model of the Venice outbreak coded in R}
-\label{fig:veniceSim}
-\end{figure}
 
 \begin{figure}[t] 
 \centering    
 \includegraphics[width=0.8\textwidth]{LabeledVeniceParishDataPlot-fix}
 \caption{Venice 1630--1631 weekly mortality plot}
 \label{fig:venicePlot}
+\end{figure}
+
+\begin{figure}[t] 
+\centering    
+\includegraphics[page=2, width=0.8\textwidth]{VeniceSim}
+\caption{Simulated model of the Venice outbreak coded in R}
+\label{fig:veniceSim}
 \end{figure}
 
 
