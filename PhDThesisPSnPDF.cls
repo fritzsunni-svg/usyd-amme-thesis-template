@@ -744,7 +744,7 @@ wish to left align your text}
 	\addcontentsline=\nocontentsline#1{#2}
 	\egroup}
 % Removes pagenumber appearing from TOC
-\addtocontents{toc}{\protect\thispagestyle{empty}}
+\addtocontents{toc}{\protect}
 
 
 % ***************************** Header Formatting ******************************
@@ -902,7 +902,7 @@ wish to left align your text}
 \newcommand{\advisorlinewidth}[1]{\renewcommand{\@advisorlinewidth}{#1}}
 
 % Submission Text
-\newcommand{\submissiontext}{A thesis submitted to The University of Sydney in partial fulfilment of the requirements for the degree of }
+\newcommand{\submissiontext}{A thesis submitted to The University of Sydney in fulfilment of the requirements for the degree of }
 
 % keywords (These keywords will appear in the PDF meta-information
 % called `pdfkeywords`.)
@@ -1117,8 +1117,8 @@ wish to left align your text}
 \newenvironment{declaration}{
 \cleardoublepage
 \setsinglecolumn
-\chapter*{\centering \Large \@declarationtitle}
-\thispagestyle{empty}
+\chapter[\@declarationtitle]{\centering \Large \@declarationtitle}
+%\thispagestyle{empty}
 }
 
 %{
@@ -1139,8 +1139,8 @@ wish to left align your text}
 \newenvironment{acknowledgements}{
 \cleardoublepage
 \setsinglecolumn
-\chapter*{\centering \Large \@acknowledgementstitle}
-\thispagestyle{empty}
+\chapter[\@acknowledgementstitle]{\centering \Large \@acknowledgementstitle}
+%\thispagestyle{empty}
 }
 
 
@@ -1257,7 +1257,7 @@ wish to left align your text}
 \newenvironment{abstract} {
 \ifPHD@abstract
 % Separate abstract as per Student Registry guidelines
-  \thispagestyle{empty}
+  %\thispagestyle{empty}
   \setsinglecolumn
   \begin{center}
     { \Large {\bfseries {\@title}} \par}
@@ -1265,7 +1265,7 @@ wish to left align your text}
   \end{center}
 \else
 	\ifPHD@sips
-	  \thispagestyle{empty}
+	  %\thispagestyle{empty}
 	  \setsinglecolumn
 	  \begin{center}
 		{ \Large {\bfseries {\@title}} \par}
@@ -1275,8 +1275,8 @@ wish to left align your text}
 	% Normal abstract in the thesis
 	  \cleardoublepage
 	  \setsinglecolumn
-	  \chapter*{\centering \Large \@abstracttitle}
-	  \thispagestyle{empty}
+	  \chapter[\@abstracttitle]{\centering \Large \@abstracttitle}
+	  %\thispagestyle{empty}
 	\fi
 \fi
 }

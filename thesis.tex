@@ -140,10 +140,7 @@
 
 % A dedication is often not included, uncommment and delete folder
 % if not needed
-\include{Dedication/dedication}
-\include{Declaration/declaration}
-\include{Acknowledgement/acknowledgement}
-\include{Abstract/abstract}
+%\include{Dedication/dedication}
 
 % An additional executive summary is only needed for a SIPS theis. Can be deleted
 % if not nessecary.
@@ -156,11 +153,19 @@
 
 \listoftodos
 
+
+\setcounter{page}{0}
 \tableofcontents
 
 \listoffigures
 
 %\listoftables
+
+\include{Declaration/declaration}
+
+\include{Abstract/abstract}
+
+\include{Acknowledgement/acknowledgement}
 
 % \printnomencl[space] space can be set as 3em between symbol and description
 %\printnomenclature[3em]
