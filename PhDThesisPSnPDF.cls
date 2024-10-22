@@ -902,7 +902,7 @@ wish to left align your text}
 \newcommand{\advisorlinewidth}[1]{\renewcommand{\@advisorlinewidth}{#1}}
 
 % Submission Text
-\newcommand{\submissiontext}{A thesis submitted to The University of Sydney in fulfilment of the requirements for the degree of }
+%\newcommand{\submissiontext}{A thesis submitted to The University of Sydney in fulfilment of the requirements for the degree of }
 
 % keywords (These keywords will appear in the PDF meta-information
 % called `pdfkeywords`.)
