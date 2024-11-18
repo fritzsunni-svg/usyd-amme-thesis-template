@@ -39,7 +39,8 @@
 % Edit spacing around figures
 \setlength{\abovedisplayskip}{4pt}
 \setlength{\belowdisplayskip}{4pt}
-
+\counterwithout{figure}{chapter}
+%\counterwithout{table}{chapter}
 % *****************************************************************************
 % ******************* Fonts (like different typewriter fonts etc.)*************
 
@@ -88,7 +89,6 @@
 \RequirePackage[labelsep=space,tableposition=top]{caption}
 \renewcommand{\figurename}{Fig.} %to support older versions of captions.sty
 
-
 % *************************** Graphics and figures *****************************
 
 %\usepackage{rotating}
@@ -108,7 +108,9 @@
 \usepackage{cleveref}
 \usepackage{footnote}
 \usepackage{float}
-
+\usepackage{graphicx}
+\counterwithout{figure}{chapter}
+%\counterwithout{table}{chapter}
 
 % ********************************** Tables ************************************
 \usepackage{booktabs} % For professional looking tables
@@ -153,7 +155,7 @@
 
 % If you would like to use biblatex for your reference management, as opposed to the default `natbibpackage` pass the option `custombib` in the document class. Comment out the previous line to make sure you don't load the natbib package. Uncomment the following lines and specify the location of references.bib file
 
-\usepackage[style=apa,sorting=nyt,sortcites=false]{biblatex}
+\usepackage[style=apa,sorting=nyt,sortcites=true]{biblatex}
 %\RequirePackage[backend=biber, style=numeric-comp, citestyle=numeric, sorting=nty, natbib=true]{biblatex}
 \addbibresource{References/references.bib} %Location of references.bib only for biblatex, Do not omit the .bib extension from the filename.
 
@@ -236,7 +238,7 @@
 % *************************** Other custom commands ****************************
 
 % At numbers in a long align* block
-\newcommand{\numberthis}{\addtocounter{equation}{1}\tag{\theequation}}
+%\newcommand{\numberthis}{\addtocounter{equation}{1}\tag{\theequation}}
 
 % Custom maths symbols (examples)
 %\newcommand{\Rwb}{\prescript{W}{}{R}_B}
