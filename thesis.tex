@@ -118,6 +118,15 @@
  \renewcommand{\tableofcontents}{}
  \renewcommand{\listoffigures}{}
  \renewcommand{\listoftables}{}
+ \newcommand{\listoflistname}{List of Plates}
+ \newlistof[]{}{}{\listoflistname}
+
+% Specify the code for a list
+\newcommand{\mylist}[1]{%
+  \refstepcounter{lists}
+  \par\noindent\textbf{List \thelists. #1}
+  \addcontentsline{lst}{lists}{\protect\numberline{\thelists}#1}\par}
+
  % \renewcommand{\printnomencl}[1][]{}
  \renewcommand{\printthesisindex}{}
  % \renewcommand{\listoftodos}{}
@@ -175,14 +184,14 @@
 % ******************************** Main Matter *********************************
 \mainmatter
 
-\include{Chapters/Bettschapter1}
+%\include{Chapters/Bettschapter1}
 \include{Chapters/TUHchapter2}
-\include{Chapters/TUHchapter3}
-\include{Chapters/TUHchapter4}
-\include{Chapters/TUHchapter5}
-\include{Chapters/TUHchapter6}
-\include{Chapters/TUHchapter7}
-\include{Chapters/TUHchapter8}
+%\include{Chapters/TUHchapter3}
+%\include{Chapters/TUHchapter4}
+%\include{Chapters/TUHchapter5}
+%\include{Chapters/TUHchapter6}
+%\include{Chapters/TUHchapter7}
+%\include{Chapters/TUHchapter8}
 
 
 % ********************************** Back Matter *******************************
@@ -212,20 +221,21 @@
 
 
 \end{spacing}
-
 % ********************************** Appendices ********************************
 \listoffigures
-
 \listoftables
-\begin{appendices} % Using appendices environment for more functunality
-	%\include{Appendix/appendix1}
+
+
+%\begin{appendices} % Using appendices environment for more functunality
+	\include{Appendix/plates}
 	%\include{Appendix/appendix2}
 
 	% Can be deleted if not a SIPS thesis
-	\ifSipsThesis
-		\include{PracticalExperience/PracticalExperience}
-	\fi
-\end{appendices}
+	%\ifSipsThesis
+	%	\include{PracticalExperience/PracticalExperience}
+	%\fi
+%\end{appendices}
+
 
 % *************************************** Index ********************************
 \printthesisindex % If index is present

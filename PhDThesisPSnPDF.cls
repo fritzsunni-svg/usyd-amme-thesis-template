@@ -1342,7 +1342,7 @@ wish to left align your text}
           \@supervisorrole \parbox[t]{\@supervisorlinewidth}{\@supervisor}
         }
       \end{center}
-      \vspace{0.5em}
+      \vspace{0.1em}
     } % supervisor is defined
   \end{minipage}
 \end{lrbox}
@@ -1360,7 +1360,7 @@ wish to left align your text}
           \@advisorrole \parbox[t]{\@advisorlinewidth}{\@advisor}
         }
       \end{center}
-      \vspace{0.5em}
+      \vspace{0.1em}
     } % advisor is defined
   \end{minipage}
 \end{lrbox}
@@ -1393,7 +1393,7 @@ wish to left align your text}
   \ifthenelse{\equal{\@college}{}}{
     % college is not defined
     \begin{center}
-      \@degreedate
+      %\@degreedate
     \end{center}
   }{
     % college is defined
@@ -1401,7 +1401,7 @@ wish to left align your text}
       \flushleft\@college
     \end{minipage}
     \begin{minipage}[b]{0.49\textwidth}
-      \flushright \@degreedate
+      %\flushright \@degreedate
     \end{minipage}
   } % college is defined
 \end{minipage}
