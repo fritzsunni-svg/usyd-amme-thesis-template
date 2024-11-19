@@ -144,7 +144,10 @@
 %\usepackage[perpage]{footmisc} % Range of footnote options
 %\usepackage[perpage]{footmisc} % Range of footnote options
 
+\renewcommand*{\postnotedelim}{\addcolon\space}
 
+\DeclareFieldFormat{postnote}{#1}
+\DeclareFieldFormat{multipostnote}{#1}
 % *****************************************************************************
 % *************************** Bibliography  and References ********************
 
@@ -158,15 +161,12 @@
 \usepackage[style=apa,sorting=nyt,sortcites=true]{biblatex}
 %\RequirePackage[backend=biber, style=numeric-comp, citestyle=numeric, sorting=nty, natbib=true]{biblatex}
 \addbibresource{References/references.bib} %Location of references.bib only for biblatex, Do not omit the .bib extension from the filename.
-
+\newcommand{\GG}[1]{}
 \fi
 
 % changes the default name `Bibliography` -> `References'
 \renewcommand{\bibname}{References}
-\renewcommand*{\postnotedelim}{\addcolon\space}
 
-\DeclareFieldFormat{postnote}{#1}
-\DeclareFieldFormat{multipostnote}{#1}
 
 
 % ******************************************************************************
@@ -196,8 +196,8 @@
 % The default value of both \appendixtocname and \appendixpagename is 
 % `Appendices'. These names can all be changed via:
 
-%\renewcommand{\appendixtocname}{List of appendices}
-%\renewcommand{\appendixname}{Appndx}
+\renewcommand{\appendixtocname}{List of plates}
+\renewcommand{\appendixname}{List of Plates}
 
 % *********************** Configure Draft Mode **********************************
 
