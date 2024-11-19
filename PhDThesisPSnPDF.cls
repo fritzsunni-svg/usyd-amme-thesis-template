@@ -306,20 +306,20 @@ supported!}
 % Compute the timestamp based on an idea of
 % Tim Piessens \texttt{<Tim.Piessens@esat.kuleuven.ac.be>}.
 
-\RequirePackage{datetime}
+%\RequirePackage{datetime}
 
-\newcount\PHD@hour \newcount\PHD@minute
-\PHD@hour=\time
-\divide \PHD@hour by 60
-\PHD@minute=\time
-\count@=\PHD@hour
-\multiply \count@ by -60
-\advance \PHD@minute by \count@
-\newcommand{\PHD@daytime}{%
-  \today\space--\space%
-  \ifnum\PHD@hour=0 00\else\ifnum\PHD@hour<10 0\fi%
-  \number\PHD@hour\fi:\ifnum\PHD@minute<10 0\fi\number\PHD@minute
-}
+%\newcount\PHD@hour \newcount\PHD@minute
+%\PHD@hour=\time
+%\divide \PHD@hour by 60
+%\PHD@minute=\time
+%\count@=\PHD@hour
+%\multiply \count@ by -60
+%\advance \PHD@minute by \count@
+%\newcommand{\PHD@daytime}{%
+ % \today\space--\space%
+  %\ifnum\PHD@hour=0 00\else\ifnum\PHD@hour<10 0\fi%
+  %\number\PHD@hour\fi:\ifnum\PHD@minute<10 0\fi\number\PHD@minute
+%}
 
 % ******************************* Draft Mode ***********************************
 % Initializing Draft Text
@@ -414,14 +414,14 @@ supported!}
 }
 
 % Draft Content
-\newcommand\DraftContent{%
-  \hspace*{\fill}
-  \Large
-  \textcolor[gray]{\draftGrayScale}{%
-    {\drafttext}\space-\space{\draftVersion}\hspace{\stretch{1}}{\PHD@daytime}
-    \hspace*{\fill}
-  }
-}
+%\newcommand\DraftContent{%
+ % \hspace*{\fill}
+  %\Large
+  %\textcolor[gray]{\draftGrayScale}{%
+   % {\drafttext}\space-\space{\draftVersion}\hspace{\stretch{1}}{\PHD@daytime}
+   % \hspace*{\fill}
+ % }
+%}
 
 % Adding watermark in draft mode with time stamp
 \RequirePackage{everypage}
