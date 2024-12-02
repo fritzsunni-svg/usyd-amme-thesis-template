@@ -155,20 +155,86 @@
 \ifuseCustomBib
 
 % If you would like to use biblatex for your reference management, as opposed to the default `natbibpackage` pass the option `custombib` in the document class. Comment out the previous line to make sure you don't load the natbib package. Uncomment the following lines and specify the location of references.bib file
-
-\usepackage[style=apa,sorting=nyt,sortcites=true]{biblatex}
+%\usepackage[authordate,autocite=inline,backend=biber, natbib]{biblatex-chicago}
+\usepackage[style=apa,sorting=nyt,dashed=true,sortcites=true]{biblatex}
+%\newcommand*{\nptextcite}{\cite}
+%\newcommand*{\nptextcites}{\cites}
 %\RequirePackage[backend=biber, style=numeric-comp, citestyle=numeric, sorting=nty, natbib=true]{biblatex}
 \addbibresource{References/references.bib} %Location of references.bib only for biblatex, Do not omit the .bib extension from the filename.
 \newcommand{\GG}[1]{}
 \fi
-
+%\DeclareDelimFormat{nameyeardelim}{\addcomma\space}
 % changes the default name `Bibliography` -> `References'
 \renewcommand{\bibname}{References}
 
 \renewcommand*{\postnotedelim}{\addcolon\space}
 \DeclareFieldFormat{postnote}{#1}
 \DeclareFieldFormat{multipostnote}{#1}
-%\DeclareFieldFormat{apacase}{#1}
+\DeclareFieldFormat{apacase}{#1}
+
+
+\makeatletter
+\renewbibmacro*{begrelated}{%
+  \booltrue{bbx@inset}}
+
+\renewbibmacro*{endrelated}{%
+  \usebibmacro*{bbx:savehash}}
+
+\newbibmacro*{bbx:dashcheck}[2]{%
+  \ifboolexpr{
+    test {\iffieldequals{fullhash}{\bbx@lasthash}}
+    and
+    not test \iffirstonpage
+    and
+    (
+       not bool {bbx@inset}
+       or
+       test {\iffieldequalstr{entrysetcount}{1}}
+    )
+  }
+    {#1}
+    {#2}}
+
+\renewbibmacro*{author}{%
+  \ifnameundef{author}
+    {\usebibmacro{labeltitle}%
+     \global\undef\bbx@lasthash}
+    {\usebibmacro{bbx:dashcheck}
+       {\bibnamedash}
+       {\printnames[apaauthor][-\value{listtotal}]{author}%
+        \usebibmacro{bbx:savehash}}%
+     \setunit*{\addspace}%
+     \printfield{nameaddon}%
+     \ifnameundef{with}
+       {}
+       {\setunit{}\addspace\mkbibparens{\printtext{\bibstring{with}\addspace}%
+        \printnames[apaauthor][-\value{listtotal}]{with}}
+        \setunit*{\addspace}}}%
+  \newunit\newblock%
+  \usebibmacro{labelyear+extrayear}}
+
+\renewbibmacro*{editorinauthpos}{%
+  \global\booltrue{bbx:editorinauthpos}%
+  \usebibmacro{bbx:dashcheck}
+    {\bibnamedash}
+    {\printnames[apaauthor][-\value{listtotal}]{editor}}%
+  \setunit{\addspace}%
+  \ifnameundef{editor}
+    {\global\undef\bbx@lasthash}
+    {\usebibmacro{bbx:savehash}%
+     \printtext[parens]{\usebibmacro{apaeditorstrg}{editor}}%
+    % need to clear editor so we don't get an "In" clause later
+     % But we also need to set a flag to say we did this so we
+     % don't lose sight of the fact we once had an editor for
+     % various year placement tests
+     \clearname{editor}%
+     \setunit{\adddot\addspace}%
+     \usebibmacro{labelyear+extrayear}%
+     \setunit{\adddot\addspace}}}
+\makeatother
+
+
+
 % ******************************************************************************
 % ************************* User Defined Commands ******************************
 
