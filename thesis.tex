@@ -111,14 +111,14 @@
 
 
 \ifdefineChapter
-
+\newcommand(\listoflist)
  % Disable the table of contents, figures, tables, index and nomenclature
  % Comment to include any of these
  \renewcommand{\maketitle}{}
  \renewcommand{\tableofcontents}{}
  \renewcommand{\listoffigures}{}
  \renewcommand{\listoftables}{}
- \newcommand{\listoflistname}{List of Plates}
+ \renewcommand{\listoflistname}{List of Plates}
  \newlistof[]{}{}{\listoflistname}
 
 % Specify the code for a list
@@ -136,7 +136,7 @@
  	3_Chapter3/chapter3,
  }
 \fi
-
+\newfloat{Plate}{htbp}{los}[chapter]
 % ***
 
 % ******************************** Front Matter ********************************
@@ -165,11 +165,13 @@
 
 \setcounter{page}{0}
 \tableofcontents
-
-%\listoffigures
-
-%\listoftables
-
+\clearpage
+\listoffigures
+\clearpage
+\listoftables
+\clearpage
+\listof{Plate}{List of plates}
+\clearpage
 %\include{Declaration/declaration}
 
 %\include{Abstract/abstract}
@@ -184,15 +186,15 @@
 % ******************************** Main Matter *********************************
 \mainmatter
 
-\include{Chapters/Bettschapter1}
+%\include{Chapters/Bettschapter1}
 \include{Chapters/TUHchapter2}
-\include{Chapters/TUHchapter3}
-\include{Chapters/TUHchapter4}
-\include{Chapters/TUHchapter5}
-\include{Chapters/TUHchapter6}
-\include{Chapters/TUHchapter7}
-\include{Chapters/TUHchapter8}
-
+%\include{Chapters/TUHchapter3}
+%\include{Chapters/TUHchapter4}
+%\include{Chapters/TUHchapter5}
+%\include{Chapters/TUHchapter6}
+%\include{Chapters/TUHchapter7}
+%\include{Chapters/TUHchapter8}
+\include{Chapters/plates}
 
 % ********************************** Back Matter *******************************
 % Backmatter should be commented out, if you are using appendices after References
@@ -221,13 +223,14 @@
 
 
 \end{spacing}
+
 % ********************************** Appendices ********************************
-\listoffigures
-\listoftables
+%\listoffigures
+%\listoftables
 
 
 %\begin{appendices} % Using appendices environment for more functunality
-	%\include{Appendix/plates}
+%	\include{Appendix/plates}
 	%\include{Appendix/appendix2}
 
 	% Can be deleted if not a SIPS thesis
