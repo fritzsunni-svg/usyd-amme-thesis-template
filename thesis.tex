@@ -170,7 +170,11 @@
 \clearpage
 \listoftables
 \clearpage
+\begingroup
+\renewcommand\numberline[1]{}
+\addcontentsline{toc}{chapter}{List of Plates}
 \listof{Plate}{List of plates}
+\endgroup
 \clearpage
 %\include{Declaration/declaration}
 
@@ -186,20 +190,20 @@
 % ******************************** Main Matter *********************************
 \mainmatter
 
-%\include{Chapters/Bettschapter1}
+\include{Chapters/Bettschapter1}
 \include{Chapters/TUHchapter2}
-%\include{Chapters/TUHchapter3}
-%\include{Chapters/TUHchapter4}
-%\include{Chapters/TUHchapter5}
-%\include{Chapters/TUHchapter6}
-%\include{Chapters/TUHchapter7}
-%\include{Chapters/TUHchapter8}
-\include{Chapters/plates}
+\include{Chapters/TUHchapter3}
+\include{Chapters/TUHchapter4}
+\include{Chapters/TUHchapter5}
+\include{Chapters/TUHchapter6}
+\include{Chapters/TUHchapter7}
+\include{Chapters/TUHchapter8}
+
 
 % ********************************** Back Matter *******************************
 % Backmatter should be commented out, if you are using appendices after References
-%\backmatter
-
+\backmatter
+\include{Chapters/plates}
 % ********************************** Bibliography ******************************
 \begin{spacing}{1}
 
