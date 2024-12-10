@@ -156,7 +156,7 @@
 
 % If you would like to use biblatex for your reference management, as opposed to the default `natbibpackage` pass the option `custombib` in the document class. Comment out the previous line to make sure you don't load the natbib package. Uncomment the following lines and specify the location of references.bib file
 %\usepackage[authordate,autocite=inline,backend=biber, natbib]{biblatex-chicago}
-\usepackage[style=apa6,sorting=nyt,dashed=true,sortcites=true]{biblatex}
+\usepackage[style=apa,sorting=nyt,dashed=true,sortcites=true]{biblatex}
 %\newcommand*{\nptextcite}{\cite}
 %\newcommand*{\nptextcites}{\cites}
 %\RequirePackage[backend=biber, style=numeric-comp, citestyle=numeric, sorting=nty, natbib=true]{biblatex}
@@ -232,14 +232,33 @@
      \usebibmacro{labelyear+extrayear}%
      \setunit{\adddot\addspace}}}
 \makeatother
-\DeclareListFormat[report]{location}{%
-  \mkbibemph{%
-    \usebibmacro{list:delim}{#1}%
-    #1\isdot
-    \printfield{location}
-    \usebibmacro{list:andothers}}}
 
+\usepackage{xpatch}
 
+\xpatchbibdriver{book}
+  {\printlist{publisher}}
+  {\usebibmacro{location+publisher}}
+  {}{}
+\xpatchbibdriver{inbook}
+  {\printlist{publisher}}
+  {\usebibmacro{location+publisher}}
+  {}{}
+  \xpatchbibdriver{article}
+  {\printlist{publisher}}
+  {\usebibmacro{location+publisher}}
+  {}{}
+  \xpatchbibdriver{inproceedings}
+  {\printlist{publisher}}
+  {\usebibmacro{location+publisher}}
+  {}{}
+  \xpatchbibdriver{phdthesis}
+  {\printlist{publisher}}
+  {\usebibmacro{location+publisher}}
+  {}{}
+  \xpatchbibdriver{thesis}
+  {\printlist{publisher}}
+  {\usebibmacro{location+publisher}}
+  {}{}
 % ******************************************************************************
 % ************************* User Defined Commands ******************************
 
